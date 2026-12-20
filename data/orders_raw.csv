@@ -1,0 +1,295 @@
+order_id,customer_name,email,city,category,product,quantity,unit_price,order_date,status
+1095,Mona Ali,mona.ali@mail.com,Alexandria,Decor,Vase,4,250,2026-09-17,Shipped
+1108,Nour Samir,nour.samir@mail.com,Mansoura,Decor,Vase,3,250,2026-05-11,Pending
+1193,Youssef Adel,youssef.adel@mail.com,Cairo,Lighting,LED Strip,3,200,20/09/2026,Pending
+1236,Nour Samir,nour.samir@mail.com,Giza,Decor,Photo Frame,3,150,2026-08-11,Delivered
+1066,Mona Ali,mona.ali@mail.com,Alexandria,Kitchen,Knife Block,1,850,2026-08-21,Shipped
+1013,Mona Ali,mona.ali@mail.com,Alexandria,Kitchen,Spice Rack,5,300,2026-10-13,Cancelled
+1237,Omar Khaled,omar.khaled@mail.com,Cairo,Kitchen,Knife Block,4,850,2026-07-18,Delivered
+1217,Ahmed Hassan,ahmed.hassan@mail.com,Mansoura,Kitchen,Pan Set,3,1200,14/02/2026,Delivered
+1139,Youssef Adel,youssef.adel@mail.com,Cairo,Bathroom,Towel Set,4,600,2026-05-07,Shipped
+1075,  Youssef Adel,youssef.adel@mail.com,Tanta,Kitchen,Spice Rack,,300,2026-09-17,Pending
+1037,Omar Khaled,omar.khaled@mail.com,Mansoura,Decor,Wall Clock,2,350,2026-02-22,Pending
+1197,Ahmed Hassan,ahmed.hassan@mail.com,Mansoura,Bedding,Duvet Cover,2,950,2026-05-05,Delivered
+1225,  Karim Nabil,karim.nabil@mail.com,Giza,Bathroom,Soap Dish,5,90,2026-05-14,Cancelled
+1061,Mona Ali,mona.ali@mail.com,cairo,Lighting,Table Lamp,1,450,2026-04-28,Cancelled
+1137,Nour Samir,nour.samir@mail.com,Cairo,Bathroom,Soap Dish,1,90,2026-08-10,Shipped
+1167,Laila Fathy,laila.fathy@mail.com,Cairo,Bathroom,Soap Dish,2,90,2026-03-25,Delivered
+1118,Ahmed Hassan,ahmed.hassan@mail.com,Tanta,Lighting,LED Strip,4,200,2026-02-07,Shipped
+1170,Youssef Adel,youssef.adel@mail.com,Alexandria,Kitchen,Pan Set,2,1200,2026-09-09,Pending
+1113,Dina Salah,dina.salah@mail.com,Assiut,Decor,Vase,1,250,2026-04-14,Shipped
+1194,Dina Salah,dina.salah@mail.com,Cairo,Bathroom,Towel Set,1,600,2026-01-24,Delivered
+1199,Karim Nabil,karim.nabil@mail.com,assiut,Kitchen,Spice Rack,5,300,"Jun 29, 2026",Shipped
+1189,  Youssef Adel,youssef.adel@mail.com,Mansoura,Decor,Photo Frame,3,150,2026-07-10,Cancelled
+1141,Hoda Mostafa,hoda.mostafa@mail.com,Tanta,Lighting,LED Strip,3,200,20-05-2026,Delivered
+1268,Dina Salah,dina.salah@mail.com,CAIRO,Kitchen,Pan Set,3,1200,2026-01-24,Shipped
+1033,Karim Nabil,karim.nabil@mail.com,Alexandria,Decor,Wall Clock,5,350,2026-10-05,Pending
+1144,Sara Ibrahim,sara.ibrahim@mail.com,Cairo,Bathroom,Soap Dish,2,90 EGP,2026-09-12,Cancelled
+1103,Mona Ali,mona.ali@mail.com,Assiut,Kitchen,Knife Block,3,850,27/01/2026,Pending
+1174,Youssef Adel,youssef.adel@mail.com,Giza,DECOR,Towel Set,1,600,2026-07-03,Pending
+1039,Mona Ali,mona.ali@mail.com,,Kitchen,Spice Rack,2,300,2026-07-18,Pending
+1220,Karim Nabil,karim.nabil@mail.com,Tanta,Decor,Photo Frame,3,150,2026-09-01,Delivered
+1192,Ahmed Hassan,ahmed.hassan@mail.com,Giza,Lighting,LED Strip,2,EGP 200,2026-01-18,cancelled
+1160,dina salah,dina.salah@mail.com,Alexandria,Decor,Wall Clock,1,350,2026-04-15,Shipped
+1271,Hoda Mostafa,hoda.mostafa@mail.com,Tanta,Decor,Vase,3,250,2026-08-05,Delivered
+1038,Laila Fathy,laila.fathy@mail.com,Assiut,Decor,Wall Clock,4,350,2026-01-01,Cancelled
+1253,Youssef Adel,youssef.adel@mail.com,Tanta,Bedding,Pillow Pair,3,400 EGP,2026-08-28,Pending
+1159,Hoda Mostafa,hoda.mostafa@mail.com,Cairo,Bedding,Duvet Cover,2,950,24/06/2026,Pending
+1020,Youssef Adel,youssef.adelmail.com,Giza,Lighting,LED Strip,4,200,2026-07-03,Pending
+1259,Nour Samir,nour.samir@mail.com,Cairo,Bedding,Duvet Cover,5,950,2026-05-09,Pending
+1085,ahmed hassan,ahmed.hassan@mail.com,Cairo,Kitchen,Pan Set,3,1200,2026-03-10,Shipped
+1049,Hoda Mostafa,hoda.mostafa@mail.com,Tanta,Lighting,Table Lamp,5,450.00,2026-09-23,Shipped
+1229,Youssef Adel,youssef.adel@mail.com,,Bathroom,Towel Set,4,600,2026-04-30,Delivered
+1169,Sara Ibrahim,sara.ibrahim@mail.com,Giza,Lighting,Table Lamp,3,450,2026-06-28,Pending
+1258,Hoda Mostafa,hoda.mostafa@mail.com,Assiut,Bedding,Bed Sheet,1,700,2026-10-26,Delivered
+1034,Omar Khaled,omar.khaled@mail.com,Giza,Lighting,Table Lamp,2,450,2026-07-25,Shipped
+1266,Laila Fathy,laila.fathy@mail.com,Assiut,Bedding,Pillow Pair,4,400.00,2026-10-16,Cancelled
+1214,ahmed hassan,ahmed.hassan@mail.com,Giza,Decor,Wall Clock,1,350,2026-01-16,Delivered
+1088,Mona Ali,mona.ali@mail.com,Assiut,Bathroom,Soap Dish,2,90,2026-05-16,Pending
+1226,Omar Khaled,omar.khaled@mail.com,Cairo,Bedding,Bed Sheet,,700,2026-09-13,delivered
+1233,Sara Ibrahim,sara.ibrahim@mail.com,Tanta,Lighting,Table Lamp,3,450,2026-05-07,Cancelled
+1162,  Mona Ali,mona.ali@mail.com,Mansoura,Bathroom,Soap Dish,1,90 EGP,2026-07-28,Pending
+1041,  Sara Ibrahim,sara.ibrahim@mail.com,Tanta,Bedding,Duvet Cover,2,950,2026-01-15,Shipped
+1110,Karim Nabil,karim.nabil@mail.com,Giza,Kitchen,Pan Set,5,"1,200.00",2026-09-12,Shipped
+1158,Ahmed Hassan,ahmed.hassan@mail.com,Assiut,Lighting,LED Strip,5,200,2026-02-24,Cancelled
+1173,Laila Fathy,laila.fathy@mail.com,Giza,Lighting,Table Lamp,5,450,2026-04-04,Delivered
+1254,Omar Khaled,omar.khaled@mail.com,Assiut,Bathroom,Soap Dish,4,90,2026-05-17,Cancelled
+1040,Mona Ali,mona.ali@mail.com,Mansoura,Bathroom,Soap Dish,4,90,2026-07-22,Delivered
+1117,Ahmed Hassan,ahmed.hassan@mail.com,Mansoura,Bathroom,Soap Dish,1,90,2026-03-07,Shipped
+1190,Hoda Mostafa,,Mansoura,Lighting,Table Lamp,1,450,2026-06-19,Pending
+1116,Omar Khaled,omar.khaled@mail.com,Assiut,Kitchen,Knife Block,4,850,2026-07-16,Shipped
+1124,Hoda Mostafa,hoda.mostafa@mail.com,Tanta,Bathroom,Soap Dish,4,90,2026-05-05,Pending
+1152,Laila Fathy,laila.fathy@mail.com,Giza,Decor,Wall Clock,2,350,2026-05-07,Pending
+1057,Mona Ali,mona.ali@mail.com,Giza,Bedding,Bed Sheet,4,700,2026-07-23,Pending
+1140,mona ali,mona.ali@mail.com,Giza,Kitchen,Knife Block,3,850,2026-02-01,Delivered
+1221,Youssef Adel,youssef.adel@mail.com,ALEXANDRIA,Bathroom,Towel Set,1,600,2026-09-23,Shipped
+1241,youssef adel,youssef.adel@mail.com,Assiut,Kitchen,Knife Block,3,850,2026-06-10,Delivered
+1102,Youssef Adel,youssef.adel@mail.com,Mansoura,Kitchen,Knife Block,,850,2026-02-09,Cancelled
+1107,Karim Nabil,karim.nabil@mail.com,Mansoura,Bathroom,Towel Set,2,600,2026-03-07,Shipped
+1125,Ahmed Hassan,ahmed.hassan@mail.com,Cairo,Lighting,Table Lamp,3,450,2026-07-30,Delivered
+1130,Nour Samir,nour.samir@mail.com,Mansoura,Bedding,Pillow Pair,5,400,2026-02-25,Pending
+1121,Nour Samir,,Tanta,Lighting,Table Lamp,3,450,2026-03-07,Shipped
+1184,Dina Salah,dina.salah@mail.com,Alexandria,Kitchen,Knife Block,2,EGP 850,2026-05-10,Cancelled
+1026,Dina Salah,dina.salah@mail.com,Cairo,Kitchen,Knife Block,1,850,2026-01-27,Pending
+1255,Laila Fathy,laila.fathy@mail.com,Alexandria ,Bathroom,Towel Set,3,600,2026-01-02,Pending
+1087,Mona Ali,mona.ali@mail.com,Cairo,Kitchen,Knife Block,5,850,2026-09-15,delivered
+1264,Karim Nabil,karim.nabil@mail.com,Mansoura,Bathroom,Soap Dish,4,90,2026-01-30,Pending
+1201,Youssef Adel,youssef.adel@mail.com,Giza,Lighting,Table Lamp,2,450,2026-04-06,Delivered
+1278,Omar Khaled,omar.khaled@mail.com,Assiut,Lighting,Table Lamp,4,450,2026-01-21,Pending
+1014,Laila Fathy,laila.fathy@mail.com,Cairo,Decor,Photo Frame,4,150,2026-10-24,Delivered
+1099,Youssef Adel,youssef.adel@mail.com,Mansoura,Bathroom,Soap Dish,2,90,2026-06-04,Cancelled
+1240,Omar Khaled,omar.khaled@mail.com,Assiut,Bathroom,Soap Dish,2,90,2026-10-26,pending
+1081,Youssef Adel,youssef.adel@mail.com,Alexandria,Bathroom,Towel Set,3,600,12-01-2026,Pending
+1055,Omar Khaled,omar.khaled@mail.com,Giza,Kitchen,Spice Rack,1,300 EGP,2026-08-08,Cancelled
+1128,Youssef Adel,youssef.adel@mail.com,Alexandria,Decor,Photo Frame,1,150,2026-04-12,Delivered
+1080,Ahmed Hassan,ahmed.hassan@mail.com,CAIRO,Bedding,Bed Sheet,3,EGP 700,2026-02-16,Pending
+1191,Ahmed Hassan,ahmed.hassan@mail.com,Alexandria,Bedding,Bed Sheet,-5,EGP 700,2026-06-01,Cancelled
+1211,Ahmed Hassan,ahmed.hassan@mail.com,Tanta,Bathroom,Towel Set,2,600,2026-08-12,Cancelled
+1091,Nour Samir,nour.samir@mail.com,Cairo,Decor,Vase,2,250,2026-10-18,Shipped
+1101,Omar Khaled,omar.khaled@mail.com,Alexandria,Bathroom,Towel Set,3,600,2026-01-07,Cancelled
+1131,Youssef Adel,youssef.adel@mail.com,Giza,Bedding,Pillow Pair,5,400,"Jan 29, 2026",Shipped
+1097,Dina Salah,dina.salah@mail.com,Cairo,Decor,Wall Clock,3,350,2026-09-18,Cancelled
+1212,Dina Salah,dina.salah@mail.com,Tanta ,Bedding,Pillow Pair,1,400,2026-10-27,Pending
+1204,Mona Ali,,Assiut,Lighting,LED Strip,1,200,2026-06-03,Shipped
+1250,NOUR SAMIR,nour.samir@mail.com,Alexandria,Decor,Photo Frame,2,150,2026-02-25,Shipped
+1176,Karim Nabil,karim.nabil@mail.com,Alexandria,Lighting,LED Strip,4,200,2026-06-06,Pending
+1232,OMAR KHALED,omar.khaled@mail.com,,Decor,Vase,2,250,17-09-2026,Cancelled
+1177,Hoda Mostafa,hoda.mostafa@mail.com,Mansoura,Bathroom,Soap Dish,5,90 EGP,2026-08-17,Pending
+1179,Sara Ibrahim,sara.ibrahim@mail.com,Cairo,Lighting,LED Strip,4,200,2026-08-31,Delivered
+1044,Nour Samir,nour.samir@mail.com,Tanta,Bedding,Duvet Cover,3,950,19/04/2026,Pending
+1224,Laila Fathy,laila.fathy@mail.com,Assiut,Kitchen,Knife Block,4,850,2026-02-18,Pending
+1100,Mona Ali,mona.ali@mail.com,Alexandria,Bathroom,Soap Dish,1,90,2026-06-19,Cancelled
+1165,Hoda Mostafa,hoda.mostafa@mail.com,Assiut,Bathroom,Towel Set,4,600,"Apr 11, 2026",Shipped
+1126,Youssef Adel,youssef.adel@mail.com,Giza,Bedding,Pillow Pair,3,400,2026-02-11,Shipped
+1146,Karim Nabil,karim.nabil@mail.com,Giza,Lighting,Table Lamp,4,450,"Apr 12, 2026",Pending
+1068,Nour Samir,nour.samir@mail.com,Giza,Kitchen,Pan Set,2,1200,2026-01-26,Cancelled
+1078,Omar Khaled,omar.khaled@mail.com,CAIRO,Kitchen,Knife Block,2,850,2026-07-02,Cancelled
+1077,Hoda Mostafa,hoda.mostafa@mail.com,Alexandria,Kitchen,Knife Block,5,EGP 850,2026-06-18,Pending
+1054,Youssef Adel,youssef.adel@mail.com,Mansoura,Bathroom,Towel Set,,600,2026-03-04,Cancelled
+1206,Mona Ali,mona.ali@mail.com,Assiut,Bedding,Duvet Cover,2,950,2026-05-14,Delivered
+1223,Ahmed Hassan,ahmed.hassan@mail.com,Alexandria,Bedding,Pillow Pair,2,400,2026-09-26,Delivered
+1082,Karim Nabil,,Mansoura,Kitchen,Spice Rack,5,300,2026-03-21,Cancelled
+1215,Ahmed Hassan,ahmed.hassan@mail.com,Alexandria,Kitchen,Spice Rack,5,300,2026-02-03,Pending
+1106,Youssef Adel,youssef.adel@mail.com,Giza,Kitchen,Spice Rack,5,300,"Aug 19, 2026",Cancelled
+1022,Nour Samir,nour.samir@mail.com,Giza,Lighting,Table Lamp,1,450,"May 25, 2026",Shipped
+1238,Omar Khaled,omar.khaled@mail.com,Mansoura,Bathroom,Soap Dish,3,90 EGP,2026-09-14,Delivered
+1186,HODA MOSTAFA,hoda.mostafa@mail.com,Giza,Lighting,Table Lamp,1,450,2026-07-10,Pending
+1060,LAILA FATHY,laila.fathy@mail.com,Alexandria,Kitchn,LED Strip,4,200,2026-01-10,Cancelled
+1265,Laila Fathy,laila.fathy@mail.com,Tanta,Bathroom,Towel Set,5,600 EGP,2026-03-26,Delivered
+1205,Youssef Adel,youssef.adel@mail.com,Cairo,Lighting,Table Lamp,4,450,2026-08-12,Shipped
+1235,Mona Ali,mona.ali@mail.com,Giza,Bedding,Bed Sheet,4,700,2026-04-11,Pending
+1273,Omar Khaled,omar.khaled@mail.com,Alexandria,Lighting,LED Strip,1,200,2026-09-10,Pending
+1111,Youssef Adel,youssef.adel@mail.com,Giza,Decor,Vase,5,250,2026-03-13,Pending
+1267,Youssef Adel,youssef.adel@mail.com,Giza,Bathroom,Soap Dish,1,90,2026-08-03,Cancelled
+1076,Laila Fathy,laila.fathy@mail.com,Alexandria,Decor,Wall Clock,2,350,"Apr 05, 2026",Shipped
+1203,Dina Salah,dina.salah@mail.com,Tanta,Bedding,Bed Sheet,4,700,17-09-2026,Pending
+1018,Omar Khaled,omar.khaled@mail.com,MANSOURA,Bedding,Bed Sheet,4,EGP 700,2026-07-23,Delivered
+1142,Hoda Mostafa,hoda.mostafa@mail.com,Cairo,Decor,Photo Frame,3,150,2026-05-22,Delivered
+1232,OMAR KHALED,omar.khaled@mail.com,,Decor,Vase,2,250,17-09-2026,Cancelled
+1166,Youssef Adel,youssef.adel@mail.com,Cairo,bedding,Duvet Cover,-4,950,2026-03-22,Delivered
+1135,Hoda Mostafa,hoda.mostafa@mail.com,Cairo,Bathroom,Soap Dish,2,90,15-08-2026,Delivered
+1029,Laila Fathy,laila.fathy@mail.com,Mansoura,Kitchen,Pan Set,,1200,2026-08-27,Cancelled
+1262,Omar Khaled,omar.khaled@mail.com,Assiut,Bedding,Pillow Pair,1,400,2026-09-29,Shipped
+1129,Omar Khaled,omar.khaled@mail.com,Giza,Bedding,Pillow Pair,2,400,2026-06-09,Shipped
+1168,Youssef Adel,youssef.adel@mail.com,Tanta,Lighting,Table Lamp,5,450,2026-02-15,Cancelled
+1120,Karim Nabil,,Giza,DECOR,Towel Set,1,600,21-01-2026,Pending
+1032,Mona Ali,mona.ali@mail.com,Alexandria,Lighting,LED Strip,5,200,2026-05-14,Pending
+1070,Ahmed Hassan,ahmed.hassan@mail.com,Cairo,Decor,Vase,1,250,2026-05-09,Delivered
+1012,Sara Ibrahim,sara.ibrahim@mail.com,,Lighting,LED Strip,2,200,2026-06-25,Shipped
+1046,Dina Salah,,Tanta,Decor,Vase,4,250,2026-09-22,Pending
+1270,Hoda Mostafa,hoda.mostafa@mail.com,Tanta,Decor,Wall Clock,4,350,2026-06-24,Pending
+1090,Dina Salah,dina.salah@mail.com,Tanta,Decor,Wall Clock,1,350,2026-04-12,Pending
+1155,Mona Ali,mona.ali@mail.com,Giza,Bathroom,Towel Set,4,600,2026-01-03,Shipped
+1114,Karim Nabil,,Alexandria,Bathroom,Soap Dish,4,90,2026-04-18,Cancelled
+1280,Nour Samir,nour.samir@mail.com,Alexandria,Decor,Wall Clock,3,350,2026-10-15,Pending
+1181,Sara Ibrahim,sara.ibrahimmail.com,Assiut,Kitchen,Spice Rack,3,300,2026-02-12,Delivered
+1119,Mona Ali,mona.ali@mail.com,Giza,Bathroom,Towel Set,2,600,2026-04-25,Delivered
+1218,Omar Khaled,omar.khaled@mail.com,Alexandria,Bedding,Duvet Cover,3,950,2026-05-31,Shipped
+1067,Sara Ibrahim,sara.ibrahim@mail.com,Assiut,Decor,Photo Frame,5,150,2026-01-23,Pending
+1219,Hoda Mostafa,hoda.mostafa@mail.com,CAIRO,Decor,Wall Clock,3,350,2026-05-12,Cancelled
+1025,Omar Khaled,omar.khaledmail.com,Mansoura,Bathroom,Towel Set,2,600,2026-02-04,Pending
+1005,Ahmed Hassan,ahmed.hassan@mail.com,Alexandria,Kitchen,Pan Set,2,1200,2026-10-13,Shipped
+1008,Dina Salah,dina.salah@mail.com,  Assiut ,Lighting,Table Lamp,4,450,2026-04-16,Shipped
+1143,Mona Ali,mona.ali@mail.com,Mansoura,Kitchen,Pan Set,4,1200,2026-09-01,Cancelled
+1065,Mona Ali,mona.ali@mail.com,Tanta,Kitchen,Spice Rack,1,300,2026-05-14,Pending
+1080,Ahmed Hassan,ahmed.hassan@mail.com,CAIRO,Bedding,Bed Sheet,3,EGP 700,2026-02-16,Pending
+1027,Hoda Mostafa,hoda.mostafa@mail.com,Giza,Lighting,Table Lamp,1,450,2026-01-14,Shipped
+1043,Mona Ali,mona.ali@mail.com,  Mansoura ,Kitchen,Pan Set,2,1200,2026-09-27,Pending
+1244,Youssef Adel,youssef.adel@mail.com,  Cairo ,Decor,Wall Clock,1,350,2026-09-08,Cancelled
+1058,Youssef Adel,youssef.adel@mail.com,Alexandria,Bedding,Bed Sheet,4,700,2026-09-21,Shipped
+1139,Youssef Adel,youssef.adel@mail.com,Cairo,Bathroom,Towel Set,4,600,2026-05-07,Shipped
+1261,Dina Salah,dina.salah@mail.com,Assiut,Lighting,Table Lamp,5,450,2026-02-16,Cancelled
+1006,Mona Ali,mona.ali@mail.com,Tanta,Bedding,Bed Sheet,3,700,2026-10-20,Pending
+1242,Youssef Adel,youssef.adel@mail.com,MANSOURA,Bathroom,Towel Set,,600,2026-03-22,Shipped
+1138,Karim Nabil,karim.nabil@mail.com,Alexandria,Bedding,Pillow Pair,2,400,17/08/2026,Cancelled
+1136,Mona Ali,mona.ali@mail.com,Cairo,Kitchen,Knife Block,4,850,2026-06-29,Pending
+1007,Dina Salah,dina.salah@mail.com,Cairo,Kitchen,Spice Rack,3,300,2026-04-07,Delivered 
+1279,Sara Ibrahim,sara.ibrahim@mail.com,Cairo,Kitchen,Spice Rack,4,300,2026-01-19,Delivered
+1277,Karim Nabil,karim.nabil@mail.com,Mansoura,Lighting,Table Lamp,5,450,06/10/2026,Pending
+1202,Dina Salah,,Giza,Kitchen,Pan Set,2,1200,2026-10-10,Shipped
+1028,Nour Samir,nour.samir@mail.com,alexandria,Bedding,Bed Sheet,5,700,2026-06-27,Shipped
+1075,  Youssef Adel,youssef.adel@mail.com,Tanta,Kitchen,Spice Rack,,300,2026-09-17,Pending
+1016,Youssef Adel,youssef.adel@mail.com,Mansoura,Decor,Photo Frame,1,150 EGP,2026-06-27,Cancelled
+1209,Omar Khaled,omar.khaled@mail.com,Assiut,Bedding,Pillow Pair,2,400,2026-04-14,Cancelled
+1098,Laila Fathy,laila.fathy@mail.com,Giza,Bedding,Pillow Pair,1,400,2026-07-21,Delivered
+1083,Nour Samir,nour.samir@mail.com,Assiut,Bathroom,Towel Set,1,600,2026-03-16,Shipped
+1063,Karim Nabil,karim.nabil@mail.com,Mansoura,Bathroom,Towel Set,5,600,2026-09-21,Cancelled
+1276,Mona Ali,mona.ali@mail.com,Giza,Bathroom,Soap Dish,1,90,2026-01-04,Shipped
+1031,  Omar Khaled,omar.khaledmail.com,Giza,Lighting,Table Lamp,3,450,2026-09-28,Delivered
+1019,Youssef Adel,youssef.adel@mail.com,Giza,Bedding,Pillow Pair,3,400,2026-10-09,Shipped
+1207,Nour Samir,nour.samir@mail.com,Assiut,Kitchen,Knife Block,3,EGP 850,2026-01-27,Shipped
+1115,Nour Samir,nour.samir@mail.com,Giza,Kitchen,Knife Block,3,850,2026-10-22,Pending
+1211,Ahmed Hassan,ahmed.hassan@mail.com,Tanta,Bathroom,Towel Set,2,600,2026-08-12,Cancelled
+1092,Nour Samir,nour.samir@mail.com,Assiut,Kitchen,Knife Block,2,850,2026-02-20,Shipped
+1002,Ahmed Hassan,ahmed.hassan@mail.com,Cairo,Decor,Photo Frame,2,150,2026-09-17,Delivered
+1153,Dina Salah,dina.salah@mail.com,Cairo,Bedding,Pillow Pair,,400,2026-04-07,Shipped
+1148,Mona Ali,mona.ali@mail.com,Tanta,Bedding,Pillow Pair,3,400,"Feb 06, 2026",Delivered
+1256,Laila Fathy,laila.fathy@mail.com,Tanta,Decor,Vase,4,250,06-09-2026,Delivered
+1180,Youssef Adel,youssef.adel@mail.com,Mansoura,Bedding,Pillow Pair,1,400,2026-07-07,Delivered
+1042,Dina Salah,dina.salah@mail.com,Giza,Bedding,Bed Sheet,3,700 EGP,2026-08-31,Pending
+1010,Omar Khaled,omar.khaled@mail.com,Alexandria,Bedding,Bed Sheet,5,700,2026-02-11,Shipped
+1094,Omar Khaled,,Mansoura,Kitchen,Spice Rack,1,300,2026-06-09,Delivered
+1145,Omar Khaled,omar.khaled@mail.com,Mansoura,Bedding,Bed Sheet,3,700,2026-06-17,Cancelled
+1048,Sara Ibrahim,sara.ibrahim@mail.com,Mansoura,Lighting,Table Lamp,2,450,2026-03-30,Delivered
+1064,Ahmed Hassan,ahmed.hassan@mail.com,Cairo,Kitchen,Knife Block,4,850,2026-04-04,Cancelled 
+1069,Omar Khaled,omar.khaled@mail.com,Tanta,Decor,Photo Frame,4,150,2026-05-29,Pending
+1171,Hoda Mostafa,hoda.mostafa@mail.com,Assiut,Kitchen,Knife Block,5,850,2026-01-28,Shipped
+1035,Ahmed Hassan,ahmed.hassan@mail.com,MANSOURA,Decor,Photo Frame,3,150,2026-01-15,Cancelled
+1274,Nour Samir,nour.samir@mail.com,Assiut,Decor,Photo Frame,5,150,"Mar 07, 2026",Delivered
+1196,Dina Salah,dina.salah@mail.com,Alexandria,Bathroom,Soap Dish,2,90,10/03/2026,Shipped
+1210,Hoda Mostafa,hoda.mostafa@mail.com,Assiut,Bedding,Pillow Pair,4,400,2026-05-03,Shipped
+1004,Mona Ali,mona.ali@mail.com,Cairo,Kitchen,Spice Rack,5,300,2026-04-25,Shipped
+1024,Youssef Adel,youssef.adel@mail.com,Cairo,Bathroom,Soap Dish,4,90,2026-07-24,Shipped
+1230,Hoda Mostafa,,Mansoura,Decor,Photo Frame,2,150,2026-09-25,Cancelled
+1164,Ahmed Hassan,,ALEXANDRIA,Decor,Vase,5,250,2026-06-09,Shipped
+1073,Omar Khaled,omar.khaled@mail.com,Alexandria,Bedding,Pillow Pair,4,400,13-03-2026,Delivered
+1172,Dina Salah,dina.salah@mail.com,Tanta,Kitchen,Spice Rack,2,300,2026-03-24,Shipped
+1089,Laila Fathy,laila.fathymail.com,Cairo,Bedding,Bed Sheet,4,700,2026-09-10,Shipped
+1133,Laila Fathy,laila.fathymail.com,Cairo,Bedding,Pillow Pair,1,400,2026-06-10,Pending
+1015,Mona Ali,mona.alimail.com,Assiut,Decor,Vase,3,250,2026-02-01,Shipped
+1185,Nour Samir,nour.samir@mail.com,Giza,Bathroom,Towel Set,4,600,2026-09-15,Cancelled
+1251,Youssef Adel,youssef.adel@mail.com,Giza,Lighting,Table Lamp,2,450,2026-08-25,Pending
+1243,Dina Salah,dina.salah@mail.com,Assiut,Bathroom,Towel Set,5,600,2026-07-29,Pending
+1231,Laila Fathy,laila.fathy@mail.com,Giza,Bedding,Pillow Pair,5,400,2026-05-12,Pending
+1178,Dina Salah,dina.salah@mail.com,Giza,Kitchen,Pan Set,4,1200,"Sep 08, 2026",Shipped
+1017,Mona Ali,mona.ali@mail.com,Giza,Bedding,Bed Sheet,1,700,2026-09-10,Cancelled
+1003,Mona Ali,mona.ali@mail.com,TANTA,Bathroom,Soap Dish,,90,2026-05-04,Shipped
+1052,Karim Nabil,karim.nabil@mail.com,Assiut,Decor,Photo Frame,,150,2026-09-20,Cancelled
+1137,Nour Samir,nour.samir@mail.com,Cairo,Bathroom,Soap Dish,1,90,2026-08-10,Shipped
+1150,Laila Fathy,laila.fathy@mail.com,Assiut,Bedding,Pillow Pair,5,400,2026-05-01,Delivered
+1272,Hoda Mostafa,hoda.mostafa@mail.com,Alexandria,Decor,Vase,4,250,2026-09-10,Cancelled
+1208,Nour Samir,nour.samir@mail.com,Tanta ,Lighting,LED Strip,1,200,2026-04-22,Delivered
+1161,Dina Salah,dina.salah@mail.com,Giza,Decor,Wall Clock,1,350,2026-06-09,Delivered
+1182,Youssef Adel,youssef.adel@mail.com,Cairo,Kitchen,Spice Rack,1,300,2026-03-11,Delivered
+1172,Dina Salah,dina.salah@mail.com,Tanta,Kitchen,Spice Rack,2,300,2026-03-24,Shipped
+1157,Mona Ali,mona.ali@mail.com,Giza,Lighting,Table Lamp,5,450,2026-07-10,Shipped
+1246,Karim Nabil,karim.nabil@mail.com,Tanta,Lighting,LED Strip,4,200,2026-04-15,Delivered
+1053,Karim Nabil,karim.nabil@mail.com,Alexandria ,Bathroom,Soap Dish,5,90,2026-05-07,Pending
+1239,Dina Salah,dina.salah@mail.com,Assiut,Bedding,Pillow Pair,1,400,27-07-2026,Pending
+1249,Ahmed Hassan,ahmed.hassan@mail.com,Mansoura,Bathroom,Soap Dish,1,90 EGP,07/01/2026,Shipped
+1195,Nour Samir,nour.samir@mail.com,Alexandria,Lighting,LED Strip,5,200,2026-02-24,pending
+1127,Laila Fathy,laila.fathy@mail.com,Assiut,Decor,Wall Clock,3,350.00,2026-01-18,Shipped
+1188,Ahmed Hassan,ahmed.hassan@mail.com,Tanta,Kitchen,Spice Rack,4,300,2026-07-04,Delivered
+1156,Nour Samir,nour.samir@mail.com,Cairo,Decor,Wall Clock,1,350,2026-04-30,Pending
+1228,Ahmed Hassan,ahmed.hassan@mail.com,Alexandria,Kitchen,Knife Block,2,850,2026-07-10,Cancelled
+1023,Dina Salah,dina.salah@mail.com,Giza,Lighting,LED Strip,3,200.00,2026-10-17,Delivered
+1269,Ahmed Hassan,ahmed.hassan@mail.com,Assiut,Bathroom,Towel Set,4,600,2026-04-20,Pending
+1021,Sara Ibrahim,sara.ibrahim@mail.com,  Cairo ,Kitchen,Pan Set,2,1200,2026-04-29,Shipped
+1154,Karim Nabil,karim.nabil@mail.com,Assiut,Decor,Wall Clock,2,350,2026-09-27,Delivered
+1051,Laila Fathy,laila.fathy@mail.com,Cairo,Kitchen,Spice Rack,1,300,2026-10-15,Shipped
+1045,Nour Samir,nour.samir@mail.com,Giza,Lighting,LED Strip,4,200,2026-10-06,Delivered
+1183,Laila Fathy,laila.fathy@mail.com,Assiut,Bedding,Duvet Cover,2,950,2026-05-28,Pending
+1215,Ahmed Hassan,ahmed.hassan@mail.com,Alexandria,Kitchen,Spice Rack,5,300,2026-02-03,Pending
+1198,sara ibrahim,sara.ibrahim@mail.com,,Kitchen,Spice Rack,4,300,2026-05-19,Delivered
+1275,Karim Nabil,karim.nabil@mail.com,Tanta,Kitchen,Knife Block,5,850,2026-07-27,Delivered
+1247,Hoda Mostafa,hoda.mostafa@mail.com,Giza,Decor,Photo Frame,4,150,2026-07-30,pending
+1216,Youssef Adel,youssef.adel@mail.com,GIZA,Lighting,Table Lamp,2,450,2026-02-24,Pending
+1036,Dina Salah,dina.salah@mail.com,Assiut,Bedding,Bed Sheet,4,700,2026-06-26,Cancelled
+1047,Karim Nabil,,Mansoura,Lighting,Table Lamp,1,450,2026-09-19,Pending
+1257,Nour Samir,nour.samir@mail.com,Cairo,Decor,Wall Clock,1,350,2026-07-17,Cancelled
+1071,Karim Nabil,karim.nabil@mail.com,Mansoura,Lighting,Table Lamp,2,450,2026-09-01,Delivered
+1014,Laila Fathy,laila.fathy@mail.com,Cairo,Decor,Photo Frame,4,150,2026-10-24,Delivered
+1105,Youssef Adel,youssef.adel@mail.com,Giza,Bathroom,Towel Set,5,EGP 600,2026-10-11,Delivered
+1127,Laila Fathy,laila.fathy@mail.com,Assiut,Decor,Wall Clock,3,350.00,2026-01-18,Shipped
+1011,Laila Fathy,laila.fathy@mail.com,cairo,Decor,Photo Frame,5,EGP 150,2026-05-28,Delivered
+1112,Hoda Mostafa,hoda.mostafa@mail.com,Alexandria,Kitchen,Pan Set,1,1200,2026-10-12,Pending
+1093,Karim Nabil,karim.nabil@mail.com,Mansoura,Decor,Photo Frame,4,150,2026-05-27,Shipped
+1096,Mona Ali,mona.ali@mail.com,Giza,Bedding,Duvet Cover,1,950,2026-10-25,Cancelled
+1093,Karim Nabil,karim.nabil@mail.com,Mansoura,Decor,Photo Frame,4,150,2026-05-27,Shipped
+1001,Youssef Adel,youssef.adel@mail.com,Tanta,Decor,Wall Clock,1,350,25/01/2026,Delivered
+1077,Hoda Mostafa,hoda.mostafa@mail.com,Alexandria,Kitchen,Knife Block,5,EGP 850,2026-06-18,Pending
+1072,Karim Nabil,karim.nabil@mail.com,Alexandria,Bathroom,Soap Dish,5,90,2026-07-21,Pending
+1175,Karim Nabil,karim.nabil@mail.com,Cairo,Bedding,Duvet Cover,3,950,2026-01-20,Shipped
+1260,Laila Fathy,,Giza,Bedding,Duvet Cover,2,950,2026-06-27,Shipped
+1227,Hoda Mostafa,hoda.mostafa@mail.com,Mansoura,Bathroom,Towel Set,1,600,2026-07-02,Shipped
+1009,Dina Salah,dina.salah@mail.com,Alexandria,Decor,Vase,3,250,2026-08-21,Pending
+1074,Mona Ali,mona.ali@mail.com,Giza,Bedding,Duvet Cover,4,950,2026-05-11,DELIVERED
+1151,Nour Samir,nour.samir@mail.com,Alexandria,Decor,Vase,3,250,2026-10-18,Cancelled
+1225,  Karim Nabil,karim.nabil@mail.com,Giza,Bathroom,Soap Dish,5,90,2026-05-14,Cancelled
+1084,  Karim Nabil,karim.nabil@mail.com,Cairo,Lighting,Table Lamp,5,450,2026-09-16,Pending
+1213,Ahmed Hassan,ahmed.hassan@mail.com,Tanta,Bedding,Duvet Cover,1,950,2026-02-27,Pending
+1149,Youssef Adel,youssef.adel@mail.com,Giza,Bedding,Duvet Cover,4,950,2026-09-13,Pending
+1200,omar khaled,omar.khaled@mail.com,Cairo,Lighting,LED Strip,-1,200,2026-03-26,Delivered
+1050,Ahmed Hassan,ahmed.hassan@mail.com,,Kitchen,Spice Rack,2,300,2026-05-08,Delivered
+1122,Mona Ali,mona.ali@mail.com,Tanta,Kitchen,Pan Set,5,1200,2026-06-03,Pending
+1123,Omar Khaled,omar.khaled@mail.com,Tanta,Bathroom,Soap Dish,1,90,2026-01-01,Cancelled 
+1152,Laila Fathy,laila.fathy@mail.com,Giza,Decor,Wall Clock,2,350,2026-05-07,Pending
+1222,Dina Salah,dina.salah@mail.com,Tanta,Kitchen,Spice Rack,1,300,2026-04-21,Cancelled
+1187,Nour Samir,nour.samir@mail.com,Giza,Bathroom,Towel Set,4,600,2026-06-17,Cancelled
+1104,Youssef Adel,youssef.adel@mail.com,Giza,Bedding,Pillow Pair,3,400,2026-09-19,Cancelled
+1132,Ahmed Hassan,,Cairo,Kitchen,Pan Set,-4,1200,2026-03-14,Delivered
+1062,Sara Ibrahim,,Mansoura,Decor,Wall Clock,2,350,2026-05-19,Cancelled
+1147,Ahmed Hassan,ahmed.hassan@mail.com,Tanta,Bathroom,Towel Set,5,600,2026-09-04,Cancelled
+1245,  Sara Ibrahim,sara.ibrahim@mail.com,Alexandria,bedding,Table Lamp,5,450,2026-04-13,Delivered
+1109,Karim Nabil,karim.nabil@mail.com,GIZA,Decor,Vase,1,250,2026-07-21,Pending
+1030,Mona Ali,mona.ali@mail.com,Mansoura,Kitchen,Pan Set,3,1200,"Jun 25, 2026",Pending
+1263,Mona Ali,mona.ali@mail.com,Giza,Kitchen,Spice Rack,,300,2026-05-16,Pending
+1079,Laila Fathy,laila.fathy@mail.com,Assiut,Bathroom,Towel Set,5,600,2026-05-23,Pending
+1059,Hoda Mostafa,hoda.mostafa@mail.com,Cairo,Bedding,Pillow Pair,3,400,2026-02-17,Cancelled
+1248,Dina Salah,dina.salah@mail.com,Alexandria,Bathroom,Towel Set,,600,2026-07-02,Cancelled
+1234,Hoda Mostafa,hoda.mostafa@mail.com,Assiut,Bedding,Duvet Cover,3,950,2026-04-07,Delivered
+1163,Sara Ibrahim,sara.ibrahim@mail.com,Mansoura,Lighting,Table Lamp,,450,2026-07-23,Cancelled
+1056,Hoda Mostafa,hoda.mostafa@mail.com,Giza,Kitchen,Pan Set,3,1200,2026-03-15,Shipped
+1252,Omar Khaled,omar.khaled@mail.com,Assiut,Kitchen,Spice Rack,5,300,2026-08-29,Pending
+1134,Sara Ibrahim,sara.ibrahim@mail.com,Cairo,Decor,Wall Clock,4,350.00,2026-09-26,Cancelled
+1086,  Ahmed Hassan,ahmed.hassan@mail.com,Mansoura,Bathroom,Towel Set,2,600,2026-09-30,Cancelled
