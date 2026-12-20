@@ -1,5 +1,9 @@
 # E-Commerce Orders ETL Pipeline
 
+![Python](https://shields.io)
+![Pandas](https://shields.io)
+![Status](https://shields.io)
+
 A modular, production-ready Python ETL (Extract, Transform, Load) pipeline built to clean, standardize, validate, and process raw e-commerce order records.
 
 ## Project Architecture
